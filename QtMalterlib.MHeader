@@ -17,6 +17,7 @@ Property
 		, "qtactiveqt"
 		, "qt5compat"
 		, "qtshadertools"
+		, "qtgraphs"
 	]
 }
 
