@@ -9,14 +9,12 @@ Property
 	MalterlibQtModules define [string] = []
 	MalterlibQtModules =+ [
 		"qtbase"
-		, "qtdeclarative"
 		, "qtimageformats"
 		, "qttools"
 		, "qtsvg"
 		, "qtscxml"
 		, "qtactiveqt"
 		, "qt5compat"
-		, "qtshadertools"
 	]
 }
 
